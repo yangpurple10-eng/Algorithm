@@ -15,6 +15,7 @@ class Solution1 {
             pw[p.charAt(i)]+=1;
             pw[s.charAt(i)]+=1;
         }
+
         if(isxiangtong(sw,pw,p)) res.add(0);
         for(int i=p.length();i<s.length();i++){
             sw[s.charAt(i)]+=1;
